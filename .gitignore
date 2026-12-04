@@ -1,0 +1,8 @@
+# competition data and large artifacts are not part of the repo
+data/
+*.zip
+*.npz
+*.pth
+v46s_kit.json
+__pycache__/
+.ipynb_checkpoints/
